@@ -8,7 +8,7 @@ class Laptop
 	char* color;
 	double price;
 public:
-	Laptop(const char *m, char *c, double p)
+	Laptop(const char *m, const char *c, double p)
 	{
 		model = new char[strlen(m) + 1];
 		strcpy_s(model, strlen(m) + 1, m);
